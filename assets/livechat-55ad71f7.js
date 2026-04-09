@@ -1,0 +1,1 @@
+const t=document.createElement("script");t.src="https://webchat.qontak.com/qchatInitialize.js";const e=document.createElement("script");e.src="https://webchat.qontak.com/js/app.js";document.head.prepend(t);document.head.prepend(e);t.onload=function(){qchatInitialize({id:"f853af62-bbf1-4249-a79e-cddf462fdbfa",code:"gn61FFECEQugRKS0aAfPaw"})};

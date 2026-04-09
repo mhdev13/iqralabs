@@ -1,0 +1,4 @@
+import"./global-8197974a.js";import"./article-50e46841.js";import"./main-04d2d792.js";import{S as a,V as l}from"./splide-extension-video.esm-a5b183bb.js";import"./axios-4d564c32.js";function r(e){const o=document.querySelector("#promo-slide-list"),s=new a(".promo-slide-container",{type:"loop",perPage:1});e.forEach(i=>{const t=document.createElement("li");t.classList.add("splide__slide","d-flex"),t.innerHTML=`
+            <a href="https://api.whatsapp.com/send?phone=6282218182023&text=Halo%20Minlabs,%20Aku%20mau%20claim%20promo%20${i.title}">
+                <img src="https://cms.iqralabs.id/images/${i.image}" alt="${i.title}" class="img-fluid w-100" style="border-radius: 15px;">
+            </a>`,o.appendChild(t)}),s.mount({Video:l})}fetch("https://iqralabs.id/api/promotion").then(e=>e.json()).then(e=>{r(e.data)});
